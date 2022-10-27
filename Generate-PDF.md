@@ -23,4 +23,7 @@ _wkhtmltopdf_ is a C library.
 _wkhtmltopdf_ and _wkhtmltoimage_ are open source (LGPLv3) command line tools to render HTML into PDF and various image formats using the Qt Web Kit rendering engine.
 
 
+We have used **ViewAsPdf** class and generated the PDF for the document like below;
+
+![GeneratePdf](https://user-images.githubusercontent.com/80381121/198296827-d6b36e10-d04b-404d-b071-f7cdf349953f.png)
 
