@@ -4,6 +4,7 @@
 
 ### [Modules/Features](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 * [Register & Login](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
+* [Login]
 * [API Client](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 * [Global Exception](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Global-Exception-Handler)
 * [Server-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Server-Side-Pagination)
