@@ -16,7 +16,7 @@
 
 ### [Files](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Generate PDF](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
-* [Upload File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
+* [Upload File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/UploadFile)
 
 ### [Lazy Loading](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Lazy-Loading)
 * [Load While Scrolling](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Load-While-Scrolling)
