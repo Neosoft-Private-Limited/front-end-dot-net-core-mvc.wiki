@@ -1,4 +1,4 @@
-## Description
+## Introduction
 When working with a service oriented architecture or microservices, the client app interacts with multiple micro services. REST APIs are the most commonly services today.
 So when designing the client application, we need to create a Rest client for each microservice or any endpoint with its own base URL and authentication mechanism, etc.
 
