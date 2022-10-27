@@ -1,10 +1,10 @@
-### Project Setup Requirements.
+## Project Setup Requirements.
 
 * For using the MVC Boilerplate, first, you need to run the **_Backend Boilerplate Project_**.
 
 * For **_Backend Boilerplate Project_** setup you can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup).
 
-Here are the steps to setup the project.
+### Here are the steps to setup the project.
 
 **Steps to setup Backend Project:-**
 1. Create a project with the template.
