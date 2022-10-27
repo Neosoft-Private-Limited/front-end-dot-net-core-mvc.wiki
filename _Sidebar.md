@@ -24,4 +24,4 @@
 
 ### [Entity CRUD Operations](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
 * [Category](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
-* [Event](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Event-Crud)
+* [Event](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Event)
