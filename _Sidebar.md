@@ -2,8 +2,8 @@
 
 ## [Project Setup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Project-Setup)
 
-### [Modules/Features](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
-* [Register](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
+### [Modules/Features](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register)
+* [Register](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register)
 * [Login](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Login)
 * [API Client](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 * [Global Exception](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Global-Exception-Handler)
