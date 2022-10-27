@@ -13,7 +13,7 @@
 1. Update the database.
 1. Run the project.
 
-After setting up the backend you need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the **BaseURL** in appsetting and then run the project.
+After setting up the backend you need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the **BaseUrl** in appsetting and then run the project.
 
 ![url](https://user-images.githubusercontent.com/87525401/198269827-b27574bd-35b6-443e-8159-43134f15a3d3.PNG)
 
