@@ -1,8 +1,8 @@
 ### Project Setup Requirements.
 
-For using the MVC Boilerplate, first, we need to run the **_Backend Boilerplate Project_**.
+* For using the MVC Boilerplate, first, you need to run the **_Backend Boilerplate Project_**.
 
-For **_Backend Boilerplate Project_** setup we can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup).
+* For **_Backend Boilerplate Project_** setup you can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup).
 
 Here are the steps to setup the project.
 
@@ -13,7 +13,7 @@ Here are the steps to setup the project.
 1. Update the database.
 1. Run the project.
 
-After setting up the backend we need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the appsetting and
-then run the project.We will see the login page.
+After setting up the backend you need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the appsetting and
+then run the project. You will see the login page.
 
 
