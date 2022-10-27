@@ -14,5 +14,6 @@ Here are the steps to setup the project.
 1. Run the project.
 
 After setting up the backend we need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the appsetting and
-then run the project.
+then run the project.We will see the login page.
+
 
