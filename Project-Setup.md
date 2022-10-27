@@ -13,7 +13,7 @@
 1. Update the database.
 1. Run the project.
 
-After setting up the backend you need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the appsetting and
+After setting up the backend you need to **clone** or **download the zip project**. Add the **_Backend Boilerplate Project_** URL to the **BaseURL** in appsetting and
 then run the project. You will see the login page.
 
 
