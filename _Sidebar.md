@@ -10,7 +10,7 @@
 * [Serilogger](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 * [Email](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 * [Toaster](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
-* [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
+* [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Modal-Popup)
 * [Session](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 
 ### [Files](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
