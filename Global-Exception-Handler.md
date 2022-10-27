@@ -140,4 +140,6 @@ We have some navigation links to showcase the GlobalExceptionHandler when we cli
 
 Let's run the application and throw some exceptions and see the error pages displayed
 
-# Image placeholder
+![erropage nav](https://user-images.githubusercontent.com/92291258/198273258-5faf1d4e-bdbc-48e3-8333-cb266d65cdc5.png)
+
+![error page](https://user-images.githubusercontent.com/92291258/198273285-43ed958f-a88b-4353-a929-7f10b5ad47ec.png)
