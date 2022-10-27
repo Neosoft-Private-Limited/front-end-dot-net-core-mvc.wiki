@@ -4,7 +4,7 @@ For using the MVC Boilerplate, first, we need to run the Backend Project.
 
 For backend project setup we can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup).
 
-Step to set up Backend Project:-
+Steps to Set-Up Backend Project:-
 1. Create a project with the template.
 2. Add the JWT setting in appsetting.
 3. Add connection string on secret json.
