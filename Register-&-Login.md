@@ -14,3 +14,7 @@ In **_MVC Boilerplate_** we have a register page. The user can register themselv
  _We have validation_
 
 ![Validation](https://user-images.githubusercontent.com/87525401/198275225-fcf46bbd-c973-4b15-b82c-3c6647035067.PNG)
+
+Fill in the fields and Register yourself. And you will be redirected to a Login page with the toast message.
+
+![ToastLogin](https://user-images.githubusercontent.com/87525401/198277960-469634e8-564e-412c-9160-51af48411b03.png)
