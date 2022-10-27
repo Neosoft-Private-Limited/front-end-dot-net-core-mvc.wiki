@@ -10,4 +10,4 @@ _We have validation._
 
 If the credentials are correct you will be redirected to the dashboard with a toast message.
 
-![Dashboard](https://user-images.githubusercontent.com/87525401/198283987-a486deab-2322-4a14-ae8f-0fa748bfe9ee.png)
+![DashboardToast](https://user-images.githubusercontent.com/87525401/198284358-a30b682b-6a53-44be-b1e4-ea8d22a85d8d.png)
