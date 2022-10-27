@@ -6,3 +6,7 @@
 
 Example shown in boilerplate is of Person list which is loaded from a txt file.
 It also gives an example of file I/O.
+
+
+
+[![PersonLazyLoading](https://user-images.githubusercontent.com/92164758/198301599-d51212b6-2fb2-4edf-b034-3ed92aff691a.png)](https://user-images.githubusercontent.com/92164758/198298230-448ed237-a8cb-4a58-8e27-4d00b057a92a.mp4)
