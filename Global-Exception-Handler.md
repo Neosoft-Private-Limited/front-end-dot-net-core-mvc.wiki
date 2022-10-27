@@ -1,0 +1,107 @@
+## Description
+**Exception handling** is one of the most important part of any application that needs to addressed and implemented properly. Exceptions are mainly means for the run time errors which occur during the execution time of the application. So, if this type of error is not properly handled, then the application will be terminated.
+
+**The Global Exception Handler** is a type of workflow designed to determine the project’s behavior when encountering an execution error. The benefit of implementing global exception handling is that you need to implement in at one place. Any exception occurs in your application will be handled, even when you add new controllers or new methods.
+
+When an error occurs during a page request then GlobalExceptionHandler catches the error and shows the error pages respective to errors
+## Code Snippet
+**Custom Global Exception Handling Middleware** is a piece of code that can be configured as a middleware in the ASP.NET Core pipeline which contains our custom error handling logics. There are a variety of exceptions that can be caught by this pipeline. This when configured in the the Program.cs class adds a middleware to the pipeline of the application that will catch any exceptions in and out of the application.
+
+So, we need to configure _UseCustomExceptionHandler_ inside Program.cs file.
+
+```bash
+app.UseCustomExceptionHandler();
+```
+
+Now create a MiddlewareExtensions file inside the Middlerware folder of MVC to add this middleware to the application pipeline as below,
+
+```bash 
+namespace MVC.Boilerplate.Middleware
+{
+    public static class MiddlewareExtensions
+    {
+        public static IApplicationBuilder UseCustomExceptionHandler(this IApplicationBuilder builder)
+        {
+            return builder.UseMiddleware<ExceptionHandlerMiddleware>();
+        }
+    }
+} 
+```
+
+let’s also create a Global Exception Handling Middleware. Create a new class and name it ExceptionHandlerMiddleware.cs inside the Middleware folder of MVC as below,
+
+```bash
+using MVC.Boilerplate.Application.Exceptions;
+using System.Net;
+
+namespace MVC.Boilerplate.Middleware
+{
+    public class ExceptionHandlerMiddleware
+    {
+        private readonly RequestDelegate _next;
+        private readonly ILogger _logger;
+
+        public ExceptionHandlerMiddleware(RequestDelegate next, ILogger<ExceptionHandlerMiddleware> logger)
+        {
+            _next = next; _logger = logger;
+        }
+
+        public async Task Invoke(HttpContext context)
+        {
+            try
+            {
+                await _next(context);
+            }
+            catch (Exception ex)
+            {
+                _logger.LogError(ex, "", null);
+                var message = ConvertException(context, ex);
+                context.Response.Redirect("/ErrorHandler/"+ message);
+            }
+        }
+
+        private int ConvertException(HttpContext context, Exception exception)
+        {
+            HttpStatusCode httpStatusCode = HttpStatusCode.InternalServerError;
+
+            context.Response.ContentType = "application/json";
+
+            var result = string.Empty;
+
+            switch (exception)
+            {
+                case ValidationException validationException:
+                    httpStatusCode = HttpStatusCode.BadRequest;
+                    break;
+                case BadRequestException badRequestException:
+                    httpStatusCode = HttpStatusCode.BadRequest;
+                    break;
+                case NotFoundException notFoundException:
+                    httpStatusCode = HttpStatusCode.NotFound;
+                    break;
+                case NotImplementedException appexception:
+                    httpStatusCode = HttpStatusCode.NotImplemented;
+                    break;
+                case UnauthorizedAccessException unAuthException:
+                    httpStatusCode = HttpStatusCode.Unauthorized;
+                    break;
+                case AuthenticationException authenticationException:
+                    httpStatusCode = HttpStatusCode.ServiceUnavailable;
+                    break;
+                case Exception ex:
+                    httpStatusCode = HttpStatusCode.InternalServerError;
+                    break;
+            }
+            return (int)httpStatusCode;
+        }
+
+       
+    }
+}
+```
+
+We have created some navigation links to showcase the GlobalExceptionHandler when we click on those links we are raising some exceptions and exception handler catches those exceptions and shows respective error pages.
+
+Let's run the application and throw some exceptions and see the error pages displayed
+
+# Image placeholder
