@@ -1,4 +1,4 @@
-## Introduction
+## Description
 
 ### It also known as asynchronous loading.
 ### It is a design pattern commonly used in computer programming and mostly in web design and development to defer initialization of an object.
