@@ -21,7 +21,7 @@ Ex:
 
 
 
-Then with every method call need to pass URL extension with respect to base URL for sending a HTTP request.
+*Then with every method call need to pass URL extension with respect to base URL for sending a HTTP request.*
 
 Ex: 
 `
