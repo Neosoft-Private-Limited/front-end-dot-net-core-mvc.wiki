@@ -1,4 +1,4 @@
-### Project setup requirements
+### Project Setup Requirements.
 
 For using the MVC Boilerplate, first, we need to run the **_Backend Boilerplate Project_**.
 
