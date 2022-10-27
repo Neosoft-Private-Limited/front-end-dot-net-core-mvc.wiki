@@ -3,7 +3,7 @@
 
 **The Global Exception Handler** is a type of workflow designed to determine the project’s behavior when encountering an execution error. The benefit of implementing global exception handling is that you need to implement in at one place. Any exception occurs in your application will be handled, even when you add new controllers or new methods.
 
-When an error occurs during a page request then GlobalExceptionHandler catches the error and shows the error pages respective to errors
+When an error occurs during a page request in our application then GlobalExceptionHandler catches the error and shows the error pages respective to errors
 ## Code Snippet
 **Custom Global Exception Handling Middleware** is a piece of code that can be configured as a middleware in the ASP.NET Core pipeline which contains our custom error handling logics. There are a variety of exceptions that can be caught by this pipeline. This when configured in the the Program.cs class adds a middleware to the pipeline of the application that will catch any exceptions in and out of the application.
 
