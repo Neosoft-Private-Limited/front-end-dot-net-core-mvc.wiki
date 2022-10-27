@@ -11,6 +11,6 @@ Steps to setup Backend Project:-
 4. Update the database.
 5. Run the project.
 
-After setting up the backend we need to clone or download the zip project. Add the backend project URL to the appsetting and
+After setting up the backend we need to **clone** or **download the zip project**. Add the backend project URL to the appsetting and
 then run the project.
 
