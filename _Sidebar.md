@@ -13,7 +13,9 @@
 * [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 * [Session](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 
-### [Files]
+### [Files](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
+* [Generate PDF](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
+* [Upload File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 
 ### [Lazy Loading]
 
