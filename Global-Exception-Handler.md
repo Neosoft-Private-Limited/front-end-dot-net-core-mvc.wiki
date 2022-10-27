@@ -30,6 +30,8 @@ namespace MVC.Boilerplate.Middleware
 
 let’s also create a Global Exception Handling Middleware. Create a new class and name it ExceptionHandlerMiddleware.cs inside the Middleware folder of MVC as below,
 
+In this class we are checking exceptions and converting those exceptions into their respective status code and calling our Error Controller page whick takes status code as parameter and shows respective error page to user
+
 ```bash
 using MVC.Boilerplate.Application.Exceptions;
 using System.Net;
@@ -99,8 +101,42 @@ namespace MVC.Boilerplate.Middleware
     }
 }
 ```
+### Code snippet of Error controller
 
-We have created some navigation links to showcase the GlobalExceptionHandler when we click on those links we are raising some exceptions and exception handler catches those exceptions and shows respective error pages.
+```bash
+public class ErrorController : Controller
+    {
+        private readonly ILogger _logger;
+        public ErrorController(ILogger<ErrorController> logger)
+        {
+            _logger = logger;
+        }
+        [Route("ErrorHandler/{statusCode}")]
+        public IActionResult HttpStatusCodeHandler(int statusCode)
+        {
+            _logger.LogInformation("HttpStatusCode action method initiated");
+            var statusCodeResult = HttpContext.Response.StatusCode;
+            switch (statusCode)
+            {
+                case 401:
+                    return RedirectToAction("Error401");
+                    break;
+                case 404:
+                    return RedirectToAction("Error404");
+                    break;
+                case 500:
+                    return RedirectToAction("Error500");
+                    break;
+                case 503:
+                    return RedirectToAction("Error503");
+                    break;
+            }
+            return View("Default");
+        }
+}
+```
+
+We have some navigation links to showcase the GlobalExceptionHandler when we click on those links we are raising some exceptions and exception handler catches those exceptions and shows respective error pages.
 
 Let's run the application and throw some exceptions and see the error pages displayed
 
