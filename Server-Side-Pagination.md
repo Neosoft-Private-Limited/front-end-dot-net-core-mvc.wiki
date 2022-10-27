@@ -22,7 +22,6 @@ We have implemented **server-side pagination, searching, and sorting** in DataTa
 ![Pagination2](https://user-images.githubusercontent.com/80381121/198289883-ccbb2932-f6a5-46bc-a16e-7786a97158d8.png)
 
 **Also, we have implemented searching.**
-
 ![Pagination3](https://user-images.githubusercontent.com/80381121/198289887-2e0f2596-e664-4bf4-9b0e-f639471de9fc.png)
 
 
