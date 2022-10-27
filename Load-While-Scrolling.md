@@ -4,7 +4,7 @@ If backend is taking serve the request till a spinner(loading sign) will be acti
 Data is loaded automatically & dynamically as user scrolls, which boosts user experience.
 
 
-Example shown in boilerplate is of Person list which is loaded from a txt file.
+Example shown in boilerplate is of Person list which is loaded from a ***txt*** file.
 It also gives an example of file I/O.
 
 
