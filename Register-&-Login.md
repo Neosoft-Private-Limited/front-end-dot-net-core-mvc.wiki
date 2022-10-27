@@ -8,3 +8,5 @@ A simple example of authentication is entering a username and password when you 
 ## Register
 
 In **_MVC Boilerplate_** we have a register page. The user can register themselves and log in with the credentials. 
+
+![Register](https://user-images.githubusercontent.com/87525401/198272434-20889160-3aef-47f0-b39a-854c40354aac.PNG)
