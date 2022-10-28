@@ -60,39 +60,14 @@ _notifyService.Warning("This is a Warning Notification");
 ```bash
 _notifyService.Information("This is an Information Notification");
 ```
-Set Toast Duration
+### Set Toast Duration
 By default, the toast gets dismissed in 5 seconds. You can set the duration(in seconds) after which the toast will be dismissed.
-
+```bash
 _notifyService.Success("This toast will be dismissed in 10 seconds.",10);
-Custom
+```
+### Custom
 As the previous 4 Modes are very static in terms of color and icon, I have added a 5th type that let's you customize everything.
-
+```bash
 _notifyService.Custom("Custom Notification - closes in 5 seconds.", 5, "whitesmoke", "fa fa-gear");
 _notifyService.Custom("Custom Notification - closes in 5 seconds.", 10, "#135224", "fa fa-gear");
-            
-Here, you add the class of the icon as required. Font Awesome icons are supported by default. You would just have to pass the icon class name. The color of the text and icon is automatically set based on the color of the notification. Supports HEXR Color Codes too!
-
-Demo - Notyf
-A Demo Implementation using ASP.NET Core MVC can be found here - https://github.com/aspnetcorehero/ToastNotification/tree/master/ToastNotification.Notyf
-
-Toastify-Js
-Usage
-Once the package is installed, open your Startup.cs and add in the following to the ConfigureServices method.
-
-services.AddToastify(config=> { config.DurationInSeconds = 1000; config.Position = Position.Right; config.Gravity = Gravity.Bottom; });
-Available Positions are Right and Left. Available Gravity is Top and Bottom
-
-More settings will be added in the upcoming releases
-
-Next, open up your _Layout.cshml file and add in the following
-
- @await Component.InvokeAsync("Toastify")
-Make sure that you add this line after loading jquery. It is usually ideal to place this code below the essential scripts and above the @await RenderSectionAsync("Scripts", required: false) line.
-
-Let's add the Constructor Injection. Add the following in your controllers / razor classes to invoke the toast notifications as required.
-
-public IToastifyService _notifyService { get; }
-public HomeController( IToastifyService notifyService)
-{
-    _notifyService = notifyService;
-}
+```           
