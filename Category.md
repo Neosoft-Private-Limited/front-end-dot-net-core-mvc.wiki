@@ -3,7 +3,9 @@ We have implemented a category example in our backend boilerplate, so we have im
 
 
 As we have several endpoints for category, here in MVC boilerplate we have implemented a some endpoints
+
 *We have implemented Client Side Pagination on Grid*
+
 *We have a Index(Grid) page which basically request for `GetAllCatgories` endpoint from our backend boilerplate project*
 ![Category Grid](https://user-images.githubusercontent.com/92164758/198330585-c8f892b3-63f4-4cb8-9763-bc6dfb38cf1d.png)
 
