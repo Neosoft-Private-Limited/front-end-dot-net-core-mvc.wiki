@@ -1,7 +1,7 @@
 ## Introduction
 We have event example in our backend boilerplate and we have created a front end for the same
 
-We have getAll, create, update, delete endpoints and we have implemented all the endpoints in our MVC boilerplate
+We have getAll, create, update, delete endpoints in our backend boilerplate and we have implemented all the endpoints in our MVC boilerplate
 
 We have _**GetEvents**_ page which requests for _**GetAllEvents**_ endpoint from our backend boilerplate
 
