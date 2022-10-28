@@ -4,18 +4,18 @@ Enter a username and password to log in to **_MVC Boilerplate_**. These credenti
 
 ![Login](https://user-images.githubusercontent.com/87525401/198270903-9378fa79-0d85-4e61-86e7-15a957f0e0d6.PNG)
 
-_We have validation._
+**_We have validation._**
 
 ![loginValidation](https://user-images.githubusercontent.com/87525401/198282423-3dfe9add-e9d3-45c4-808c-95f924650920.PNG)
 
-If the credentials are correct you will be redirected to the dashboard with a toast message.
+**If the credentials are correct you will be redirected to the dashboard with a toast message.**
 
 ![DashboardToast](https://user-images.githubusercontent.com/87525401/198284358-a30b682b-6a53-44be-b1e4-ea8d22a85d8d.png)
 
-If the credentials are incorrect, it will show the error toast message.
+**If the credentials are incorrect, it will show the error toast message.**
 
 ![errorLogin](https://user-images.githubusercontent.com/87525401/198285014-9517962d-81d4-4d97-86f4-b6dafae2397c.PNG)
 
-If the user is not registered, it will show the error toast message.
+**If the user is not registered, it will show the error toast message.**
 
 ![NoAccount](https://user-images.githubusercontent.com/87525401/198285944-fef74eb1-81ff-4b5e-8e5c-f40bded83211.PNG)
