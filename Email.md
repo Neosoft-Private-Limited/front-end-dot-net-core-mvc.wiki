@@ -18,7 +18,7 @@ appsettings.json file has specified the values for the _FromAddress_, the _ApiKe
   },
 ```
 
-Now, create model classes for _Email_ and _EmailSettings_ at location Core/ProjectName.Application/Models/Mail as below,
+Now, create model classes for _Email_ and _EmailSettings_ at location Core/ProjectName.Application/EmailHelper as below,
 
 ```bash
 public class Email
@@ -38,7 +38,7 @@ public class EmailSettings
     }
 ```
 
-Then create an interface named _IEmailService_ at location Core/ProjectName.Application/Contracts/Infrastructure as below,
+Then create an interface named _IEmailService_ at location Core/ProjectName.Application/EmailHelper as below,
 
 ```bash
 public interface IEmailService
@@ -47,7 +47,7 @@ public interface IEmailService
     }
 ``` 
 
-Create a service class named _EmailService_ at location Core/Infrastructure/ProjectName.Infrastructure/Mail to implement _IEmailService_ interface
+Create a service class named _EmailService_ at location Core/ProjectName.Application/EmailHelper to implement _IEmailService_ interface
 
 ```bash
 public class EmailService : IEmailService
