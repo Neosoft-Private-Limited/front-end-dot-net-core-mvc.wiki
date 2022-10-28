@@ -90,10 +90,10 @@ public class EmailService : IEmailService
     }
 ```
 
-Configure this in _InfrastructureServiceRegistration_ at same location as below,
+Configure this in ServiceRegistration_ at same location as below,
 
 ```bash
-public static class InfrastructureServiceRegistration
+public static class ServiceRegistration
     {
         public static IServiceCollection AddInfrastructureServices(this IServiceCollection services, IConfiguration configuration)
         {
