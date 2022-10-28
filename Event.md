@@ -5,6 +5,8 @@ We have getAll, create, update, delete endpoints in our backend boilerplate and 
 
 We have _**GetEvents**_ page which requests for _**GetAllEvents**_ endpoint from our backend boilerplate
 
+*We have implemented Client Side Pagination on Grid*
+
 ![event List](https://user-images.githubusercontent.com/92291258/198344869-7f9e4a32-72c5-4c37-bb56-2023a997dad9.png)
 
 We have a _**Create Event**_ page which creates a event and acknowledges for the same and we have validations for all the fields
