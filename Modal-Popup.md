@@ -4,7 +4,7 @@
 
 - Modal popup is a good way to interact with the end users. You can use Modals for sign ups, displaying notifications/alerts, action conformation and handling register and login forms.
 - Our modal will be generic which means you will be free to use it for whatever purpose you'd like. Here you can use it as conformation modal for delete operation.
-We can easily create the popup modal by setting some attribute values in below line of code. It calls the script written in delete.js, which is used to create a MModal Popup from HTML that renders in the browser.
+We can easily create the popup modal by setting some attribute values in below line of code. It calls the script written in delete.js, which is used to create a Modal Popup from HTML that renders in the browser.
 
 ```bash
 <a class="btn btn-sm btn-danger delete"
