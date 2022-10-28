@@ -106,54 +106,58 @@ public static class InfrastructureServiceRegistration
 ```
 
 
-Then, create a event handler named _CreateEventCommandHandler_ at location Core/ProjectName.Application/Features/Events/Commands/CreateEvent,
+Then, send email at your service,
 
 ```bash
-public class CreateEventCommandHandler : IRequestHandler<CreateEventCommand, Response<Guid>>
-    {
-        private readonly IEventRepository _eventRepository;
-        private readonly IMapper _mapper;
-        private readonly IEmailService _emailService;
-        private readonly ILogger<CreateEventCommandHandler> _logger;
+public IEmailClient _emailService;
+        private readonly INotyfService _notyf;
+        private readonly IAccountService _service;
 
-
-        public CreateEventCommandHandler(IMapper mapper, IEventRepository eventRepository, IEmailService emailService, ILogger<CreateEventCommandHandler> logger)
+        public AccountController(IEmailClient emailService,INotyfService notfy, IAccountService service)
         {
-            _mapper = mapper;
-            _eventRepository = eventRepository;
+            _notyf = notfy;
             _emailService = emailService;
-            _logger = logger;
+            _service=service;
         }
 
-        public async Task<Response<Guid>> Handle(CreateEventCommand request, CancellationToken cancellationToken)
+        public IActionResult Login()
         {
-            var validator = new CreateEventCommandValidator(_eventRepository);
-            var validationResult = await validator.ValidateAsync(request);
-
-            if (validationResult.Errors.Count > 0)
-                throw new Exceptions.ValidationException(validationResult);
-
-            var @event = _mapper.Map<Event>(request);
-
-            @event = await _eventRepository.AddAsync(@event);
-
-            //Sending email notification to admin address
-            var email = new Email() { To = "", Body = $"A new event was created: {request}", Subject = "A new event was created" };
-
-            try
-            {
-                await _emailService.SendEmail(email);
-            }
-            catch (Exception ex)
-            {
-                _logger.LogError($"Mailing about event {@event.EventId} failed due to an error with the mail service: {ex.Message}");
-            }
-
-            var response = new Response<Guid>(@event.EventId, "Inserted successfully ");
-
-            return response;
+            return View();
         }
-    }
+
+        [HttpPost]
+        public async Task<IActionResult> LoginAsync(Login login)
+        {
+
+            if (ModelState.IsValid)
+            {
+           
+                LoginResponse loginResponse = await _service.Login(login);
+                if (loginResponse.UserName != null)
+                {
+                    HttpContext.Session.SetString("UserName", loginResponse.UserName);
+                    _notyf.Success("Logged In Successfully");
+                    // Email Configuration
+                    Email _email = new Email();
+                    _email.To = loginResponse.Email;
+                    _email.Body = "You logged in Successfully";
+                    _email.Subject = "Confirmation Email";
+                    _emailService.SendEmail(_email);
+                    return RedirectToAction("Index", "Home");
+                }
+                else
+                {
+                   
+                    _notyf.Error(loginResponse.Message);
+                    return View();
+                }
+
+            }
+            else
+            {
+                return View();
+            }           
+        }
 ```
 
 
