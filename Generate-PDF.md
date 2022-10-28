@@ -25,7 +25,8 @@ _wkhtmltopdf_ and _wkhtmltoimage_ are open source (LGPLv3) command line tools to
 
 We have used **ViewAsPdf** class and generated the PDF for the document like below;
 
-` public class GeneratePDFController : Controller
+```bash
+ public class GeneratePDFController : Controller
     {
         public async Task<IActionResult> Index()
         {
@@ -36,7 +37,8 @@ We have used **ViewAsPdf** class and generated the PDF for the document like bel
         {
             return new ViewAsPdf(Invoice.GetOne());
         }
-    }`
+    }
+```
 
 ![GeneratePdf](https://user-images.githubusercontent.com/80381121/198296827-d6b36e10-d04b-404d-b071-f7cdf349953f.png)
 
