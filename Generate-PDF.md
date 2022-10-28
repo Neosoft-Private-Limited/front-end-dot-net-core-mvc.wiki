@@ -1,6 +1,7 @@
 ### Description
 
 We can generate PDF file of our documents and download it in order to save it for later use. So, we have implemented this feature using **Rotativa** package. 
+
 **Rotativa** is an **open-source package**. We can easily generate the pdf using the Rotativa library. It uses the _wkhtmltopdf_ tool which is used to create a PDF document from HTML that renders in the browser.
 
 
