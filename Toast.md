@@ -19,7 +19,7 @@ Or
 ```bash
 dotnet add package AspNetCoreHero.ToastNotification
 ```
-###Notyf
+### Notyf
 Once the package is installed, open your Startup.cs and add in the following to the ConfigureServices method.
 ```bash
 services.AddNotyf(config=> { config.DurationInSeconds = 10;config.IsDismissable = true;config.Position = NotyfPosition.BottomRight; });
