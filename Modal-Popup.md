@@ -16,6 +16,7 @@
   data-action-url="@(@Url.Action("DeleteEvent","Event", new {eventId=@item.EventId}))">
   Delete <i class="fas fa-trash alt"></i>
 </a>
+```
 Here's how it looks like when we click on button:
 
 ![DeleteEventPopup1](https://user-images.githubusercontent.com/88362571/198540442-1fb64097-06cf-43ce-8450-f62158baea6f.png)
