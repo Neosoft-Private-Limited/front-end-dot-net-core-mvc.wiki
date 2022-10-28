@@ -16,7 +16,6 @@ As we didn't add any files to upload, the upload button is disabled.
 **_We have validation for Size and File Type_**
 
 ![SizeValidation](https://user-images.githubusercontent.com/87525401/198513526-ca7046f3-0910-4ade-b3cd-dd9b8757f93f.png)
-
 ![TypeValidation](https://user-images.githubusercontent.com/87525401/198515258-b6f3fc5e-9cb0-428a-90e3-fdc949aa9e02.png)
 
 **As we add the file the upload button is enabled.**
