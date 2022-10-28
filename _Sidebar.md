@@ -10,7 +10,7 @@
 * [Server-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Server-Side-Pagination)
 * [Serilogger](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Logger)
 * [Email](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Email)
-* [Toaster](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
+* [Toast]https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast
 * [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Modal-Popup)
 * [Session](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register-&-Login)
 
