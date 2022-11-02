@@ -1,4 +1,4 @@
-# What is Sendgrid
+# What is SendGrid
 
 SendGrid is a cloud-based email marketing tool that assists marketers and developers with campaign management and audience engagement. 
 
