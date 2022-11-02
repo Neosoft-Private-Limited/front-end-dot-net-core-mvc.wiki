@@ -24,7 +24,7 @@
 ### [Entity CRUD Operations](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
 * [Category](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
 * [Event](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Event)
-### [NPM Modules](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
+### [Nuget Packages](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
 * [SendGrid](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Sendgrid)
 * [Asp.NetCoreHero.ToastNotification](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
 * [Rotativa.AspNetCore](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
