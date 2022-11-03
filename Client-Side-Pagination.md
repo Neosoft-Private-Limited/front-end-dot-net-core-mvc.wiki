@@ -4,7 +4,7 @@
 
 _We just need to add this code_
 
-bash```
+```bash
  var table = $('#table_id').DataTable({
             "lengthMenu": [ [2, 5, 10, -1], [ 2, 5, 10, "All"] ],
             "pageLength": 5
