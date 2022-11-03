@@ -14,6 +14,8 @@ ASP.NET Core MVC Boilerplate is a well-documented application template. It's not
 * Validation
 * Custom Error Pages
 
+
+
 ## Layers
 ### Common
 We have implemented a base layer where we implement our generic and least dependent modules.
@@ -23,8 +25,8 @@ We have implemented Custom Exceptions, several Helpers, common Models.
 This layer contains an MVC structure it is dependent on the common layer. It also includes Middlewares, logs files, Extensions, Services. 
 
 
-### NPM Modules
-* [Serilog](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
-* [SendGrid](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Sendgrid)
-* [ToastNotification](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/ToastNotification)
-* [Rotativa](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
+### Nuget Packages
+* [Serilog.AspNetCore](https://www.nuget.org/packages/Serilog.AspNetCore)
+* [SendGrid](https://sendgrid.com/)
+* [Asp.NetCoreHero.ToastNotification](https://www.nuget.org/packages/AspNetCoreHero.ToastNotification/)
+* [Rotativa.AspNetCore](https://www.nuget.org/packages/Rotativa.AspNetCore)
