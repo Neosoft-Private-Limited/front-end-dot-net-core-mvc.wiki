@@ -10,7 +10,7 @@
 * [Global Exception](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Global-Exception-Handler)
 * [Serilogger](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Logger)
 
-### [Helpers](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Helpers)
+### [Helpers](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/API-Client)
 * [API Client](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/API-Client)
 * [Email](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Email)
 
