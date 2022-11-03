@@ -1,7 +1,6 @@
-## [Boilerplate?](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Why-MVC-Boilerplate)
-
 ## [Home](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
-* [Introduction](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
+
+## [Boilerplate?](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Why-MVC-Boilerplate)
 
 ## [Project Setup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Project-Setup)
 * [Setup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Project-Setup)
