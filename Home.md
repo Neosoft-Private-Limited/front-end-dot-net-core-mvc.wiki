@@ -25,8 +25,6 @@ We have implemented Custom Exceptions, several Helpers, common Models.
 This layer contains an MVC structure it is dependent on the common layer. It also includes Middlewares, logs files, Extensions, Services. 
 
 
-***
-
 ## External Resources
 
 * [Serilog.AspNetCore](https://github.com/serilog/serilog-aspnetcore/blob/dev/README.md)
