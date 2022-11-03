@@ -6,9 +6,10 @@ DataTables is a powerful Javascript library for adding interaction features to H
 
 **Steps to add DataTable**
 
-Step 1: Add the class Library DataTable.
+**Step 1:** Add the class Library DataTable.
 image
-Step 2: Initialising DataTables
+
+**Step 2:** Initialising DataTables
 
 All that is now required is to add a few lines of Javascript:
 ```bash
