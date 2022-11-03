@@ -22,7 +22,7 @@
 * [Generate PDF](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Upload File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/UploadFile)
 
-### [UI Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/UI-Components)
+### [UI Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
 * [Toast](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
 * [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Modal-Popup)
 
