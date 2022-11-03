@@ -2,7 +2,7 @@
 
 ***We have implemented Client Side Pagination on Grid using DataTable***
 
-_We just need to add this code_
+_We need to follow the steps of Grid DataTable and add this code_
 
 ```bash
  var table = $('#table_id').DataTable({
