@@ -14,7 +14,7 @@ ASP.NET Core MVC Boilerplate is a well-documented application template. It's not
 * Validation
 * Custom Error Pages
 
-## Layer
+## Layers
 ### Common
 We have implemented a base layer where we implement our generic and least dependent modules.
 This layer contains enterprise logic, entities, enums,models, exceptions, helpers. Enterprise logic can be shared across many systems. Note that this layer will never depend on anything else.
