@@ -5,24 +5,36 @@ Transmitting a file from your computer to another computer. "File upload" is ess
 
 The upload control checks the file extension as well as the limitation of file size. This validates the control before uploading the file from the client side and shows the warning message to the end-user using JavaScript.
 
-![FileUpload](https://user-images.githubusercontent.com/87525401/198513084-58a92148-9c64-4690-a1e7-2edfbbe5f33f.png)
+- So to see the Modal Popup first you need to go to File Upload section which is inside file Operations module.
+
+![fileUpload1](https://user-images.githubusercontent.com/88362571/199823816-f9794516-767f-4b76-958d-994949e2b9f2.png)
+
 
 **Here you can upload the file.**
 
-![DisableButton1](https://user-images.githubusercontent.com/87525401/198517941-631098a0-1ee7-41fd-b42e-a69aa7f09e14.PNG)
+![fileUpload2](https://user-images.githubusercontent.com/88362571/199823818-18decd30-2f4e-4870-a1f3-213339121fa6.png)
 
-As we didn't add any files to upload, the upload button is disabled.
+Initially as you didn't added any files to upload, the upload button is disabled.
+
+- After selecting a file to upload it apply some client side validations.
 
 **_We have validation for Size and File Type_**
+- When you select file greater then 1MB. it shows error message as bellows:
 
-![SizeValidation1](https://user-images.githubusercontent.com/87525401/198518019-e9f4f85f-972e-46bb-84ee-9550940a15e7.PNG)
-![TypeValidation1](https://user-images.githubusercontent.com/87525401/198518054-1b5cca5c-a7ec-4e39-a589-054e7e114afc.png)
+![fileUploadSizeError](https://user-images.githubusercontent.com/88362571/199823826-6442d86b-bb47-4c3d-8408-70e3516e26b4.png)
 
-**As we add the file the upload button is enabled.**
+-When you select file with unsupported Files extension then it shows error message as bellows:
 
-![Enable1](https://user-images.githubusercontent.com/87525401/198518133-4dc71d35-b5b9-495f-80e4-b56960ad8eb6.PNG)
+![fileUploadExtensionError](https://user-images.githubusercontent.com/88362571/199823825-1f79912a-5f96-4e86-b6f1-7557b294c086.png)
 
-**After the file is uploaded the link is added, to download or delete the uploaded file.**
+**As we added the file the upload button is enabled.**
 
-![Link1](https://user-images.githubusercontent.com/87525401/198518193-2c1ecdb4-fab6-4572-9da5-fc40d61d72df.PNG)
+![fileUploadAccepted](https://user-images.githubusercontent.com/88362571/199823822-f2fffe2c-9496-47c7-a615-5db9d352028d.png)
 
+**After the file is uploaded successfully the link is added to download or delete the uploaded file.**
+So it will looks like as follows after successfully uploading file by using file upload control.
+
+![fileUploadSucccess1](https://user-images.githubusercontent.com/88362571/199823832-0e3bec53-e06d-4e35-b356-293f6e90a857.png)
+
+By clicking on file name you can able to download the uploaded file.
+![fileUploadSucccess](https://user-images.githubusercontent.com/88362571/199823828-0a4b8be3-5757-455b-88be-b57b9a2cce1a.png)
