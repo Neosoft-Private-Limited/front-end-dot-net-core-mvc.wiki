@@ -7,6 +7,7 @@
 * [Login](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Login)
 * [Global Exception](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Global-Exception-Handler)
 * [Server-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Server-Side-Pagination)
+* [Client-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
 * [Serilogger](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Logger)
 * [Toast](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
 * [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Modal-Popup)
