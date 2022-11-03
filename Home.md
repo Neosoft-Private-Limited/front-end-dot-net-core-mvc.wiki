@@ -20,4 +20,11 @@ We have implemented a base layer where we implement our generic and least depend
 This layer contains enterprise logic, entities, enums,models, exceptions, helpers. Enterprise logic can be shared across many systems. Note that this layer will never depend on anything else.
 We have implemented Custom Exceptions, several Helpers, common Models.
 ### MVC
-This layers contains MVC structure it is dependent on core layer(Application). It also contains Middlewares, logs files, Extensions, Service  
+This layers contains MVC structure it is dependent on core layer(Application). It also contains Middlewares, logs files, Extensions, Services. 
+
+
+### NPM Modules
+* [Serilog](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
+* [SendGrid](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Sendgrid)
+* [ToastNotification](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/ToastNotification)
+* [Rotativa](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
