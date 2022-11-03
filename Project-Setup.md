@@ -2,7 +2,7 @@
 
 * For using the MVC Boilerplate, first, you need to run the **_Backend Boilerplate Project_**.
 
-* For **_Backend Boilerplate Project_** setup you can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki/Project-Setup).
+* For **_Backend Boilerplate Project_** setup you can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Project-Setup).
 
 **Step 1: The steps to setup the Backend project.**
 
