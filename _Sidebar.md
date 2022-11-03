@@ -15,7 +15,7 @@
 * [Email](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Email)
 
 ### [Grid](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Grid)
-* [Client-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
+* [Client-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Client-Side-Pagination)
 * [Server-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Server-Side-Pagination)
 
 ### [File Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
