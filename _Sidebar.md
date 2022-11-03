@@ -1,4 +1,4 @@
-## [Home](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
+## [Boilerplate](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki)
 
 ## [Introduction](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Introduction)
 
