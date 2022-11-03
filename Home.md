@@ -23,11 +23,3 @@ This layer contains enterprise logic, entities, enums,models, exceptions, helper
 We have implemented Custom Exceptions, several Helpers, common Models.
 ### MVC
 This layer contains an MVC structure it is dependent on the common layer. It also includes Middlewares, logs files, Extensions, Services. 
-
-
-### Nuget Packages
-* [Serilog.AspNetCore](https://github.com/serilog/serilog-aspnetcore/blob/dev/README.md)
-* [SendGrid](https://www.twilio.com/blog/send-emails-using-the-sendgrid-api-with-dotnetnet-6-and-csharp)
-* [Asp.NetCoreHero.ToastNotification](https://github.com/aspnetcorehero/ToastNotification/blob/master/README.md)
-* [Rotativa.AspNetCore](https://github.com/webgio/Rotativa.AspNetCore/blob/master/README.md)
-
