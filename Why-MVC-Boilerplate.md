@@ -1,6 +1,8 @@
-**What is MVC Boilerplate?** - Its a template consolidated with project structure, features and components
+**What is MVC Boilerplate?**
+- Its a template consolidated with project structure, features and components
 
-**Need of MVC Boilerplate?** - Kick-start with basic structure, features and components for Rapid Development
+**Need of MVC Boilerplate?** 
+- Kick-start with basic structure, features and components for Rapid Development
 
 **Myths of Boilerplate?**
  - Boilerplate provides a complete solution for any project and any use cases
