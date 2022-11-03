@@ -32,3 +32,6 @@ This layer contains an MVC structure it is dependent on the common layer. It als
 * [DataTables](https://datatables.net/manual/installation)
 * [Asp.NetCoreHero.ToastNotification](https://github.com/aspnetcorehero/ToastNotification/blob/master/README.md)
 * [Rotativa.AspNetCore](https://github.com/webgio/Rotativa.AspNetCore/blob/master/README.md)
+* [Bootstrap](https://getbootstrap.com/docs/5.2/getting-started/introduction/)
+* [jQuery](https://api.jquery.com/)
+* [jQuery-Validation](https://www.javatpoint.com/jquery-validation)
