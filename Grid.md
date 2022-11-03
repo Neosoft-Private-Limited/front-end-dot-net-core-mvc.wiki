@@ -1,4 +1,4 @@
-## Grid
+## Setting up Grid
 
 _We have used Data Table for creating a Grid._
 
