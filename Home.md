@@ -28,6 +28,6 @@ This layer contains an MVC structure it is dependent on the common layer. It als
 ### Nuget Packages
 * [Serilog.AspNetCore](https://github.com/serilog/serilog-aspnetcore/blob/dev/README.md)
 * [SendGrid](https://www.twilio.com/blog/send-emails-using-the-sendgrid-api-with-dotnetnet-6-and-csharp)
-* [Asp.NetCoreHero.ToastNotification](https://www.nuget.org/packages/AspNetCoreHero.ToastNotification/)
+* [Asp.NetCoreHero.ToastNotification](https://github.com/aspnetcorehero/ToastNotification/blob/master/README.md)
 * [Rotativa.AspNetCore](https://github.com/webgio/Rotativa.AspNetCore/blob/master/README.md)
 
