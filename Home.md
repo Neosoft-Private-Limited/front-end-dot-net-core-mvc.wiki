@@ -27,6 +27,6 @@ This layer contains an MVC structure it is dependent on the common layer. It als
 
 ### Nuget Packages
 * [Serilog.AspNetCore](https://www.nuget.org/packages/Serilog.AspNetCore)
-* [SendGrid](https://sendgrid.com/)
+* [SendGrid](https://www.nuget.org/packages/Sendgrid/9.20.0#:~:text=NuGetInstall-Package%20SendGrid%20-Version%209.20.0%20This%20command%20is%20intended,uses%20the%20NuGet%20module%27s%20version%20of%20Install-Package.%20README)
 * [Asp.NetCoreHero.ToastNotification](https://www.nuget.org/packages/AspNetCoreHero.ToastNotification/)
 * [Rotativa.AspNetCore](https://www.nuget.org/packages/Rotativa.AspNetCore)
