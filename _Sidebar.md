@@ -5,13 +5,15 @@
 ### [Modules/Features](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register)
 * [Register](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Register)
 * [Login](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Login)
-* [API Client](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/API-Client)
 * [Global Exception](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Global-Exception-Handler)
 * [Server-Side Pagination](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Server-Side-Pagination)
 * [Serilogger](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Logger)
-* [Email](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Email)
 * [Toast](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
 * [Modal Popup](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Modal-Popup)
+
+### [Helpers](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Helpers)
+* [API Client](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/API-Client)
+* [Email](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Email)
 
 ### [Files](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Generate PDF](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
