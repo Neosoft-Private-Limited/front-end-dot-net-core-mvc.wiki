@@ -9,4 +9,4 @@ It also gives an example of file I/O.
 
 
 
-[![PersonLazyLoading](https://user-images.githubusercontent.com/92164758/198301599-d51212b6-2fb2-4edf-b034-3ed92aff691a.png)](https://user-images.githubusercontent.com/92164758/198298230-448ed237-a8cb-4a58-8e27-4d00b057a92a.mp4)
+![LazyLoading-Scroll-GIF](https://user-images.githubusercontent.com/92164758/199920060-1289304c-66cd-419f-9f00-788e3b228630.gif)
