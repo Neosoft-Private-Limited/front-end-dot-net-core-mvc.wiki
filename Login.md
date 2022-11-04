@@ -16,7 +16,7 @@ Enter a username and password to log in to **_MVC Boilerplate_**. These credenti
 
 **If the credentials are correct you will be redirected to the dashboard with a toast message.**
 
-![Dashboard](https://user-images.githubusercontent.com/87525401/199660998-4db96306-beea-45ca-9eda-22176e0451a2.png)
+![Dashboard](https://user-images.githubusercontent.com/87525401/199914674-8b7845fb-3c4f-4f2d-a697-c6828651b56d.png)
 
 **If the credentials are incorrect, it will show the error toast message.**
 
