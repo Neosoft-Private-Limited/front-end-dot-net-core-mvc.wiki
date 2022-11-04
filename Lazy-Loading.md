@@ -3,7 +3,7 @@
 ### Lazy loading can occur on different moments in the application, but it typically happens on some user interactions such as scrolling and navigation.
 
 
-![LazyLoading-Dropdown](https://user-images.githubusercontent.com/92164758/199917680-477fc9ef-d801-4c5b-a99b-17fd228a4394.png)
+![LazyLoading-Dropdown](https://user-images.githubusercontent.com/92164758/199917966-45ebb5e3-c6fe-48e3-a878-8ce47d107c8a.png)
 
 
 ## Advantages
