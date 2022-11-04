@@ -24,7 +24,7 @@ Initially as you didn't added any files to upload, the upload button is disabled
 
 -When you select file with unsupported Files extension then it shows error message as bellows:
 
-![fileUploadExtensionError](https://user-images.githubusercontent.com/88362571/199823825-1f79912a-5f96-4e86-b6f1-7557b294c086.png)
+![TypeError](https://user-images.githubusercontent.com/87525401/199917497-e1e69f6d-fd76-4c23-ad61-e3096730e028.PNG)
 
 **As we added the file the upload button is enabled.**
 
