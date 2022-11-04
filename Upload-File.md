@@ -36,4 +36,4 @@ So it will look as follows after successfully uploading a file by using file upl
 ![FileSuccess](https://user-images.githubusercontent.com/87525401/199918679-201c34eb-ca88-4549-815e-12de5ed6af18.png)
 
 By clicking on the file name you can able to download the uploaded file.
-![fileUploadSucccess](https://user-images.githubusercontent.com/88362571/199823828-0a4b8be3-5757-455b-88be-b57b9a2cce1a.png)
+![FileDownload](https://user-images.githubusercontent.com/87525401/199918996-37a9df0f-3810-4f3d-aef3-08e726aaff84.PNG)
