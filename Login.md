@@ -10,7 +10,7 @@ Enter a username and password to log in to **_MVC Boilerplate_**. These credenti
 
 ![Login](https://user-images.githubusercontent.com/87525401/198270903-9378fa79-0d85-4e61-86e7-15a957f0e0d6.PNG)
 
-**_We have validation._**
+**_Image below demonstrates validation_**
 
 ![loginValidation](https://user-images.githubusercontent.com/87525401/198282423-3dfe9add-e9d3-45c4-808c-95f924650920.PNG)
 
