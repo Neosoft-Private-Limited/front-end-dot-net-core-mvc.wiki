@@ -71,3 +71,5 @@ As the previous 4 Modes are very static in terms of color and icon, I have added
 _notifyService.Custom("Custom Notification - closes in 5 seconds.", 5, "whitesmoke", "fa fa-gear");
 _notifyService.Custom("Custom Notification - closes in 5 seconds.", 10, "#135224", "fa fa-gear");
 ```           
+*Toast Messages*
+![ToastLogin](https://user-images.githubusercontent.com/87525401/198277960-469634e8-564e-412c-9160-51af48411b03.png)
