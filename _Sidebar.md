@@ -21,8 +21,6 @@
 ### [File Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Generate PDF](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Upload File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Upload-File)
-* [Export File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Export-File)
-
 
 ### [UI Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
 * [Toast Notifications](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
@@ -32,6 +30,6 @@
 * [Load While Scrolling](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Load-While-Scrolling)
 * [Async Load (ViewComponent)](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Async-Load)
 
-### [Entity CRUD Operations](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
+### [CRUD Operations](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
 * [Category](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Category)
 * [Event](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Event)
