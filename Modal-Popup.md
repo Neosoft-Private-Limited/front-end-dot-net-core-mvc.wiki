@@ -34,7 +34,7 @@ We can easily create the popup modal by setting some attribute values in below l
 
 - So to see the Modal Popup first you need to go to Event section.
 
-![GenericModal1](https://user-images.githubusercontent.com/88362571/199811724-71b525ee-61ea-40b5-ad5d-36114ff02db2.png)
+![EventModule](https://user-images.githubusercontent.com/88362571/199923637-6cea5158-ae0d-4b6c-ae13-3c1ae490d704.png)
 
 - Click on Delete Button.
 
