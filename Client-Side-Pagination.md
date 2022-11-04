@@ -1,4 +1,4 @@
-## Client-Side Pagination
+### Client-Side Pagination
 
 - As you know, there are no inbuilt Grids in ASP.NET Core. You need to either create your own or use third-party Grids available from the NuGet package. The best option is to use the client-side grid. In this article, so we have used the jQuery DataTables Grid.
 For that you can downloaded DataTables Scripts and add it to the project. 
