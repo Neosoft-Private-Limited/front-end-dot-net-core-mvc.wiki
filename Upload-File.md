@@ -33,7 +33,7 @@ Initially as you didn't added any files to upload, the upload button is disabled
 **After the file is uploaded successfully the link is added to download or delete the uploaded file.**
 So it will look as follows after successfully uploading a file by using file upload control.
 
-![fileUploadSucccess1](https://user-images.githubusercontent.com/88362571/199823832-0e3bec53-e06d-4e35-b356-293f6e90a857.png)
+![FileSuccess](https://user-images.githubusercontent.com/87525401/199918679-201c34eb-ca88-4549-815e-12de5ed6af18.png)
 
 By clicking on the file name you can able to download the uploaded file.
 ![fileUploadSucccess](https://user-images.githubusercontent.com/88362571/199823828-0a4b8be3-5757-455b-88be-b57b9a2cce1a.png)
