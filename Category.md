@@ -1,8 +1,8 @@
 ## Introduction
-We have implemented a category example in our backend boilerplate, so we have implemented a front end for same
+We have implemented a **Category Entity in our Backend Boilerplate**, so we have implemented a front end for same
 
 
-As we have several endpoints for category, here in MVC boilerplate we have implemented a some endpoints
+As we have several endpoints for Category, here in MVC boilerplate we have implemented some endpoints
 
 ***We have implemented Client Side Pagination on Grid***
 
