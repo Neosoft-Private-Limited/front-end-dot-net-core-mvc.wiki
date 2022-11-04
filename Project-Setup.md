@@ -15,9 +15,9 @@ _Steps to set up Backend Project:-_
 
 **Step 2: Steps to setup the MVC Boilerplate**
 
-*  Clone/Download as zip.
-* Add backend boilerplate URL in BaseURL.
-* Set `MVC.Boilerplate` as startup project.
+1 Clone/Download as zip.
+1 Add backend boilerplate URL in BaseURL.
+1 Set `MVC.Boilerplate` as startup project.
 
 ![BaseURL](https://user-images.githubusercontent.com/92164758/198315290-aab720aa-0717-4234-a1c3-9df9c1496492.png)
 
