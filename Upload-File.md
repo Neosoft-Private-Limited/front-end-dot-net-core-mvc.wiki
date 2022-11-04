@@ -20,7 +20,7 @@ Initially as you didn't added any files to upload, the upload button is disabled
 **_We have validation for Size and File Type_**
 - When you select file greater then 1MB. it shows error message as bellows:
 
-![fileUploadSizeError](https://user-images.githubusercontent.com/88362571/199823826-6442d86b-bb47-4c3d-8408-70e3516e26b4.png)
+![SizeError](https://user-images.githubusercontent.com/87525401/199916995-e2de7edd-a7ca-428f-96cd-66c2a2a9075a.PNG)
 
 -When you select file with unsupported Files extension then it shows error message as bellows:
 
