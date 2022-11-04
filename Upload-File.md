@@ -22,18 +22,18 @@ Initially as you didn't added any files to upload, the upload button is disabled
 
 ![SizeError](https://user-images.githubusercontent.com/87525401/199916995-e2de7edd-a7ca-428f-96cd-66c2a2a9075a.PNG)
 
--When you select file with unsupported Files extension then it shows error message as bellows:
+-When you select a file with an unsupported Files extension then it shows an error message as bellows:
 
 ![TypeError](https://user-images.githubusercontent.com/87525401/199917497-e1e69f6d-fd76-4c23-ad61-e3096730e028.PNG)
 
 **As we added the file the upload button is enabled.**
 
-![fileUploadAccepted](https://user-images.githubusercontent.com/88362571/199823822-f2fffe2c-9496-47c7-a615-5db9d352028d.png)
+![FileEnable](https://user-images.githubusercontent.com/87525401/199918220-73451c92-8a32-4566-b39f-6d56e66b599e.PNG)
 
 **After the file is uploaded successfully the link is added to download or delete the uploaded file.**
-So it will looks like as follows after successfully uploading file by using file upload control.
+So it will look as follows after successfully uploading a file by using file upload control.
 
 ![fileUploadSucccess1](https://user-images.githubusercontent.com/88362571/199823832-0e3bec53-e06d-4e35-b356-293f6e90a857.png)
 
-By clicking on file name you can able to download the uploaded file.
+By clicking on the file name you can able to download the uploaded file.
 ![fileUploadSucccess](https://user-images.githubusercontent.com/88362571/199823828-0a4b8be3-5757-455b-88be-b57b9a2cce1a.png)
