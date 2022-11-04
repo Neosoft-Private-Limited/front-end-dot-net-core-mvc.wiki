@@ -19,8 +19,6 @@ _Steps to set up Backend Project:-_
 * Add backend boilerplate URL in BaseURL.
 * Set `MVC.Boilerplate` as startup project.
 
-*You are all set*
-
 ![BaseURL](https://user-images.githubusercontent.com/92164758/198315290-aab720aa-0717-4234-a1c3-9df9c1496492.png)
 
 You will see the login page.
