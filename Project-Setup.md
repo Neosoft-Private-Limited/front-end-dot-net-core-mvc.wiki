@@ -4,7 +4,7 @@
 
 * For **_Backend Boilerplate Project_** setup you can refer to this [link](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Project-Setup).
 
-**Step 1: The steps to setup the Backend project.**
+**Step 1: Setup the Backend project.**
 
 _Steps to set up Backend Project:-_
 1. Create a project with the template.
