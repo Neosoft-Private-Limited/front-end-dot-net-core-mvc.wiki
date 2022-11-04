@@ -23,9 +23,6 @@ _We need to follow the steps of Grid DataTable and add this code_
 
 ```bash
  var table = $('#table_id').DataTable({
-        stateSave: true, autoWidth: true,
-            "lengthMenu": [ [4, 8, 10, -1], [ 4, 8, 10, "All"] ],
-            "pageLength": 4,
              dom: 'Bfrtip',
              "buttons": [
                     {
