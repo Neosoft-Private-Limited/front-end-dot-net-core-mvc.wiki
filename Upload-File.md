@@ -11,7 +11,7 @@ The upload control checks the file extension as well as the limitation of file s
 
 **Here you can upload the file.**
 
-![fileUpload2](https://user-images.githubusercontent.com/88362571/199823818-18decd30-2f4e-4870-a1f3-213339121fa6.png)
+![FileUpload](https://user-images.githubusercontent.com/87525401/199916383-96251764-672d-43c8-8e4e-fc194d6df958.png)
 
 Initially as you didn't added any files to upload, the upload button is disabled.
 
