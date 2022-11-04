@@ -9,6 +9,6 @@
  - Boilerplate is rigid and cannot be modified
 
 **Facts of Boilerplate**
- - Any boilerplate is created with a mindset to provide a template or skeleton
- - Any boilerplate cannot accommodate all project requirements as it varies from project to project and client to client
- - Any boilerplate is created with flexibility to grow as per needs, but not on the cost of security, performance, & scalability underlying architecture and design principles
+ - Any boilerplate is created with a mindset to provide a **template** or **skeleton**
+ - Any boilerplate **cannot** accommodate all project requirements as it varies from project to project and client to client
+ - Any boilerplate is created with flexibility to grow as per needs, **but not on the cost of security, performance, & scalability** underlying architecture and design principles
