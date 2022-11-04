@@ -14,7 +14,7 @@ _We need to follow the steps of Grid DataTable and add this code_
 ```
 
 *We have an Index(Grid) page which basically requests for the `GetAllCatgories` endpoint from our backend boilerplate project*
-![Category Grid](https://user-images.githubusercontent.com/92164758/198330585-c8f892b3-63f4-4cb8-9763-bc6dfb38cf1d.png)
+![CategoryGrid](https://user-images.githubusercontent.com/88362571/199918544-8be24ff2-3a34-4ecd-90b5-30bb9bdf8871.PNG)
 
 
 ### Export File
@@ -54,3 +54,7 @@ _We need to follow the steps of Grid DataTable and add this code_
         });
 
 ```
+
+-copy, excel, csv, pdf and print options with datatable :
+
+![ExportFile](https://user-images.githubusercontent.com/88362571/199918787-587a719d-a4a3-4fe1-94b7-c306c635f1e4.png)
