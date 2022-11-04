@@ -14,4 +14,4 @@ As we have several endpoints for Category, here in MVC boilerplate we have imple
 *We have a Create Category page which creates a category and acknowledges with toast message*
 ![Business](https://user-images.githubusercontent.com/87525401/199921876-d777a636-d971-4f6b-8481-c6f7821905c5.PNG)
 #  
-![category created](https://user-images.githubusercontent.com/92164758/198330258-b0a1ea04-fd8a-462b-8870-a6dc735d113d.png)
+![ToastCategory](https://user-images.githubusercontent.com/87525401/199922279-b54a4dde-c586-4c45-8e40-56ff0c2180e1.png)
