@@ -7,5 +7,5 @@ On page load it makes request simultaneously to all view components and it doesn
 
 Example shown in boilerplate is of Animals list which is rendered from ***.txt*** file.
 
-[![Async Load Example](https://user-images.githubusercontent.com/92164758/198303048-4d277362-a694-41e1-9029-d79e4fb3da61.png)](
-https://user-images.githubusercontent.com/92164758/198305382-75982fe4-1f0e-4f28-beb4-065e23611273.mp4)
+
+![LazyLoading-AsyncLoad-GIF](https://user-images.githubusercontent.com/92164758/199922580-b2a119e4-b7ec-4295-9e95-17aadb9ad82a.gif)
