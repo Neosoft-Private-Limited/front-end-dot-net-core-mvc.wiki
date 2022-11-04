@@ -73,3 +73,5 @@ _notifyService.Custom("Custom Notification - closes in 5 seconds.", 10, "#135224
 ```           
 *Toast Messages*
 ![ToastLogin](https://user-images.githubusercontent.com/87525401/198277960-469634e8-564e-412c-9160-51af48411b03.png)
+![ErrorToast](https://user-images.githubusercontent.com/87525401/198279673-612f4328-0fa0-48fe-9842-dec999d1a193.PNG)
+![update toaster](https://user-images.githubusercontent.com/92291258/198346801-7984728d-560f-4a0a-9b6b-769cf7b1a8fe.png)
