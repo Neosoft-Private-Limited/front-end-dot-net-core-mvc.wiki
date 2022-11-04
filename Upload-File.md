@@ -7,8 +7,7 @@ The upload control checks the file extension as well as the limitation of file s
 
 - So to see the Modal Popup first you need to go to File Upload section which is inside file Operations module.
 
-![fileUpload1](https://user-images.githubusercontent.com/88362571/199823816-f9794516-767f-4b76-958d-994949e2b9f2.png)
-
+![fileUploadComponent](https://user-images.githubusercontent.com/87525401/199915206-4ba91b5c-e1a6-4405-8d99-0e7f544e09f6.png)
 
 **Here you can upload the file.**
 
