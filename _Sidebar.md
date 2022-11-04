@@ -21,6 +21,8 @@
 ### [File Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Generate PDF](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Generate-PDF)
 * [Upload File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Upload-File)
+* [Export File](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Upload-File)
+
 
 ### [UI Components](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
 * [Toast Notifications](https://github.com/NeoSOFT-Technologies/front-end-dot-net-core-mvc/wiki/Toast)
