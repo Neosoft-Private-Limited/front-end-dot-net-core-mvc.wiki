@@ -13,8 +13,9 @@ _Steps to set up Backend Project:-_
 1. Update the database.
 1. Run the project.
 
-**Step 2: Steps to setup the MVC Boilerplate**
+**Step 2: Setup the MVC Boilerplate**
 
+_Steps to set up MVC Boilerplate:-_
 1. Clone/Download as zip.
 1. Add backend boilerplate URL in BaseURL.
 1. Set `MVC.Boilerplate` as startup project.
